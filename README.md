@@ -14,6 +14,17 @@ EverFlavor AI is a team project that helps people find recipes based on their pr
 
 [View the EverFlavor AI team repository](https://github.com/Chloe-Tu2/The-EverFlavor-AI)
 
+## ITAI 2277 Coursework
+
+| Milestone | What it shows |
+|---|---|
+| [Phase 01 Project Proposal](coursework/phase-01-project-proposal/) | Problem, project scope, and planned technical approach |
+| [Phase 02 Data Pipeline](coursework/phase-02-data-pipeline/) | Recipe data sources, preprocessing, and exploratory analysis |
+| [Phase 03 Working AI Model](coursework/phase-03-working-ai-model/) | Model training and evaluation |
+| [Phase 04 Integrated Prototype](coursework/phase-04-integrated-prototype/) | Streamlit prototype, integration, and testing |
+| [Phase 05 Final Project Delivery](coursework/phase-05-final-project-delivery/) | Final project package and presentation slides |
+| [Capstone Final Presentation](coursework/final-presentation/) | Final PowerPoint, slides PDF, report, and source code |
+
 ## Course Notes
 
 - **Recipe discovery:** The app ranks recipes by how close they are to a user's calorie goal and checks ingredients against selected restrictions.
